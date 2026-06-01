@@ -1,0 +1,134 @@
+/-window-rule {
+    geometry-corner-radius 12
+    clip-to-geometry true
+}
+
+window-rule {
+    match is-floating=true
+    min-width 100
+    min-height 100
+}
+
+window-rule {
+    match app-id="fdm"
+    open-maximized false
+    open-floating true
+    default-column-width { fixed 1280; }
+    default-window-height { fixed 720; }
+}
+
+window-rule {
+    match app-id="eog"
+    open-maximized false
+    open-floating true
+    default-column-width { fixed 1280; }
+    default-window-height { fixed 720; }
+}
+
+window-rule {
+    match title="(?i).*calculator.*"
+    open-maximized false
+    open-floating true
+    default-column-width { fixed 640; }
+    default-window-height { fixed 640; }
+}
+
+window-rule {
+    match app-id="(?i).*nautilus.*"
+    open-maximized true
+}
+
+window-rule {
+    match app-id="(?i).*postman.*"
+    open-maximized true
+}
+
+window-rule {
+    match title="(?i).*flyenv.*"
+    open-maximized true
+}
+
+window-rule {
+    match title="(?i).*lutris.*"
+    open-maximized true
+}
+
+window-rule {
+    match title="Google Chrome"
+    open-maximized true
+}
+
+window-rule {
+    match title="(?i).*discord.*"
+    open-maximized true
+}
+
+window-rule {
+    match title="Brave"
+    open-maximized true
+}
+
+window-rule {
+    match title="(?i).*pcsx2.*"
+    open-maximized true
+}
+
+window-rule {
+    match title="(?i).*navicat premium.*"
+    open-maximized true
+}
+
+window-rule {
+    match title="(?i).*zen browser.*"
+    open-maximized true
+}
+
+window-rule {
+    match title="(?i).*wps.*"
+    open-maximized true
+}
+
+window-rule {
+    match title="(?i).*ferdium.*"
+    open-maximized true
+}
+
+window-rule {
+    match title="Visual Studio Code"
+    open-maximized true
+}
+
+window-rule {
+    match title="Spotify"
+    open-maximized true
+}
+
+window-rule {
+    match title="YouTube Music"
+    open-maximized true
+}
+
+window-rule {
+    match title="Steam"
+    open-maximized true
+}
+
+window-rule {
+    match title="Heroic Games Launcher"
+    open-maximized true
+}
+
+window-rule {
+    match title="Celluloid"
+    open-maximized true
+}
+
+window-rule {
+    match title="Document Viewer"
+    open-maximized true
+}
+
+window-rule {
+    match title="ONLYOFFICE"
+    open-maximized true
+}

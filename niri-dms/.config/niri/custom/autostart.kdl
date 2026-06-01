@@ -1,0 +1,9 @@
+// spawn-sh-at-startup "sleep 5 && linux-wallpaperengine --screen-root eDP-1  --bg 2991666003 --fullscreen-pause-only-active --no-audio-processing --silent"
+spawn-sh-at-startup "dbus-update-activation-environment --all"
+spawn-sh-at-startup "/usr/lib/pam_kwallet_init"
+// spawn-sh-at-startup "nm-applet"
+spawn-at-startup "~/.local/bin/niri-sidebar" "listen"
+
+// For Noctalia Shell
+///spawn-sh-at-startup "qs -c noctalia-shell"
+spawn-sh-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
